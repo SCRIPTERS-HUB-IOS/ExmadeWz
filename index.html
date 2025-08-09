@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>exmadeW</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+<div id="tsparticles"></div>
+<div class="bg-gradient"></div>
+
+<div class="content fade-in">
+  <h1 class="title neon-text">exmadeW</h1>
+
+  <a href="methods.html" class="btn neon-btn">Methods</a>
+
+  <a href="https://discord.gg/skDSzwCScu" class="btn neon-btn discord-btn">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png" alt="Discord" class="discord-logo" />
+    Our Discord
+  </a>
+
+  <div class="slider-container">
+    <label for="brightness">Brightness</label>
+    <input type="range" id="brightness" min="50" max="150" value="100">
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+tsParticles.load("tsparticles", {
+  background: { color: "transparent" },
+  particles: {
+    number: { value: 80 },
+    color: { value: ["#ff0000", "#00ffff", "#ff00ff"] },
+    shape: { type: "circle" },
+    opacity: { value: 0.8, animation: { enable: true, speed: 1, minimumValue: 0.3 } },
+    size: { value: 3, animation: { enable: true, speed: 2, minimumValue: 1 } },
+    move: { enable: true, speed: 2, direction: "none", outModes: "out" },
+    links: { enable: true, distance: 150, color: "#ffffff", opacity: 0.3, width: 1 }
+  }
+});
+</script>
+</body>
+</html>
